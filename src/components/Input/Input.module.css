@@ -1,0 +1,82 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.labelRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-s);
+}
+
+.labelEnd {
+  flex-shrink: 0;
+  font-size: var(--font-label-size);
+  font-weight: 500;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: 0 var(--spacing-xs);
+  min-height: 48px;
+  background: var(--color-gray-100);
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-md);
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.field:focus-within {
+  border-color: var(--color-primary-500);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.fieldError {
+  border-color: var(--color-error);
+}
+
+.fieldError:focus-within {
+  border-color: var(--color-error);
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.12);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  padding: var(--spacing-xs) 0;
+  font-family: inherit;
+  font-size: var(--font-body-size);
+  color: var(--color-gray-700);
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--color-gray-500);
+}
+
+.iconLeft,
+.iconRight {
+  display: inline-flex;
+  color: var(--color-primary-500);
+  flex-shrink: 0;
+}
+
+.iconLeft svg,
+.iconRight svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 1.75;
+}
+
+.error {
+  margin: 0;
+  font-size: var(--font-caption-size);
+  color: var(--color-error);
+}

@@ -1,0 +1,11 @@
+.row {
+  display: flex;
+  gap: var(--spacing-s);
+  width: 100%;
+}
+
+.brandIcon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}

@@ -1,0 +1,17 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-s);
+  margin: var(--spacing-s) 0;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: var(--color-gray-300);
+}
+
+.label {
+  color: var(--color-gray-500);
+  flex-shrink: 0;
+}

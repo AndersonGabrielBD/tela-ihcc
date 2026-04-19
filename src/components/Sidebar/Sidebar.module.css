@@ -1,0 +1,96 @@
+.sidebar {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100%;
+  padding: var(--spacing-l) var(--spacing-l) var(--spacing-m);
+  background: var(--color-primary-500);
+  color: var(--color-white);
+  overflow: hidden;
+}
+
+.glow,
+.glowSecondary {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.glow {
+  width: 420px;
+  height: 420px;
+  right: -120px;
+  top: 10%;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.glowSecondary {
+  width: 320px;
+  height: 320px;
+  left: -80px;
+  bottom: 18%;
+  background: rgba(25, 174, 124, 0.18);
+}
+
+.header {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-s);
+}
+
+.logoMark {
+  display: inline-flex;
+  color: var(--color-white);
+}
+
+.brand {
+  color: var(--color-white) !important;
+  font-weight: 700;
+}
+
+.hero {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-s);
+  max-width: 420px;
+}
+
+.heroTitle {
+  color: var(--color-white) !important;
+  font-size: clamp(28px, 3vw, var(--font-h1-size));
+}
+
+.heroSubtitle {
+  color: rgba(255, 255, 255, 0.88) !important;
+  font-size: var(--font-body-size);
+}
+
+.stats {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--spacing-m);
+  padding-top: var(--spacing-m);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xxs);
+}
+
+.statValue {
+  color: var(--color-white) !important;
+  font-size: var(--font-h2-size);
+}
+
+.statLabel {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
